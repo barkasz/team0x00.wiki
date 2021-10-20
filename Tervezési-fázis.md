@@ -24,7 +24,7 @@ Az alábbi fejezet ismerteti a szoftverrel kapcsolatos követelményeket, mind f
 * feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
 
 ## Kliens oldali követelmények
-* vagy egy webes vagy iOS vagy Android implementáció
+* webes implementáció
 
 ## Use-case-ek
 ![Use-case diagram](https://github.com/barkasz/team0x00/blob/main/docs/images/abrak-UseCaseDiagram.png)
