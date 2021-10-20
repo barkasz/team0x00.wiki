@@ -18,7 +18,7 @@ Az alábbi fejezet ismerteti a szoftverrel kapcsolatos követelményeket, mind f
 * a keresés funkció csak bejelentkezés után érhető el
 * a rendszert távolról is el lehet érni.
 
-## Szerver oldali funkciók követelmények
+## Szerver oldali funkcionális követelmények
 * CAFF feldolgozási képesség
 * teljesítmény megfontolásokból C/C++ nyelven kell implementálni
 * feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
