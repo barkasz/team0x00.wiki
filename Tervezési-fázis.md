@@ -65,7 +65,7 @@ A threatek meghatározására a STRIDE-ot használtuk.
 |                          |Threats                                                                                               |
 |--------------------------|------------------------------------------------------------------------------------------------------|
 |Spoofing                  |● Egyik felhasználó másnak adja ki magát például adminisztrátornak                                    |
-|Tampering                 |●	Hálózati kommunikáción átmenő adat módosítása<br>a felhasználó és a webszerver közt, harmadik fél által<br>● Adatbázisok módosulnak<br>● Feltöltött tartalom ellenőrzésének megkerülése                                             |
+|Tampering                 |●	Hálózati kommunikáción átmenő adat módosítása<br>a felhasználó és a webszerver közt, harmadik fél által<br>● Feltöltött tartalom ellenőrzésének megkerülése                                             |
 |Repudiation               |● Az adminisztrátor nyomtalanul módosít/töröl valamit<br>● A felhasználó nyomtalanul tölt fel képet   |
 |Information Disclosure    |● Jelszók, személyes adat (feltöltött képek, felhasználónév, email cím)<br>kiszivárgása a rendszeren kívülre<br>●	Session adatok kiszivárgása                                                                                        |
 |Denial of Service         |● A webszerver túlterhelésével elérhetetlenné válhat a teljes szolgáltatás                            |
