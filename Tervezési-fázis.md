@@ -103,23 +103,43 @@ A rendszer viselkedését a use-case-ek működését leíró szekvencia diagram
 
 ![Session ellenorzes](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-session-ellenorzes.png)
 
+***
+
 ![Adminisztrator hozzaadas](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-adminisztrator-hozzaadas.png)
+
+***
 
 ![CAFF feltoltes](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-CAFF-feltoltes.png)
 
+***
+
 ![CAFF kereses](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-CAFF-kereses.png)
+
+***
 
 ![CAFF torles](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-CAFF-torles.png)
 
+***
+
 ![Kommenteles](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-kommenteles.png)
+
+***
 
 ![Felhasznaloi adatmodositas](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-felhasznaloi-adatmodositas.png)
 
+***
+
 ![Felhasznaloi fiok torlese](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-felhasznaloi-fiok-torlese.png)
+
+***
 
 ![Felhasznaloi fiok letrehozasa](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-felhasznaloi-fiok-letrehozasa.png)
 
+***
+
 ![Kijelentkezes](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-kijelentkezes.png)
+
+***
 
 ![Bejelentkezes](https://github.com/barkasz/team0x00/blob/main/docs/images/sequence-bejelentkezes.png)
 
