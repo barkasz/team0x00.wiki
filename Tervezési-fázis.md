@@ -7,21 +7,21 @@ Egy olyan online áruházat kell készíteni, amiben egyedi formátumú animált
 Az alábbi fejezet ismerteti a szoftverrel kapcsolatos követelményeket, mind funkcionális, mind biztonsági szempontokból.
 
 ## Funkcionális követelmények
-* felhasználóknak kell tudni regisztrálni és belépni
-* felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni
-* a feltöltött CAFF fájlok tartalmazzák a feltöltő nevét
-* felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni ezeket törölni/módosítani nem lehet
-* a rendszerben legyen adminisztrátor felhasználó, aki tud CAFF fájlokat törölni
-* az adminisztrátornak kell tudnia felhasználót törölni és jelszót beállítani
-* az adminisztrátornak kell tudnia másik adminisztrátort létrehozni.
-* a CAFF fájlokat csak bejelentkezés után lehet megtekinteni, kommentet hozzáfűzni
-* a keresés funkció csak bejelentkezés után érhető el
-* a rendszert távolról is el lehet érni.
+* A felhasználóknak tudni kell regisztrálni és belépni.
+* A felhasználóknak tudni kell CAFF fájlt feltölteni.
+* A felhasználóknak tudni kell CAFF fájlt letölteni.
+* A felhasználóknak tudni kell CAFF fájlt keresni.
+* A felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni ezeket törölni/módosítani nem lehet.
+* A rendszerben legyen adminisztrátor felhasználó, aki tud CAFF fájlokat törölni.
+* Az adminisztrátor tud felhasználót törölni és jelszót beállítani.
+* Az adminisztrátor tud másik adminisztrátort létrehozni.
+* A felhasználók a rendszert csak bejelentkezés után tudják használni.
+* A rendszert távolról is el lehet érni.
 
 ## Szerver oldali funkcionális követelmények
-* CAFF feldolgozási képesség
-* teljesítmény megfontolásokból C/C++ nyelven kell implementálni
-* feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
+* CAFF feldolgozási képesség.
+* A CAFF parsert teljesítmény megfontolásokból C/C++ nyelven kell implementálni.
+* A backend többi részét Python nyelven implementáljuk.
 
 ## Kliens oldali követelmények
 * webes implementáció
