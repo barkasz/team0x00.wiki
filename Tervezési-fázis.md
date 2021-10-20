@@ -149,7 +149,7 @@ A rendszer viselkedését a use-case-ek működését leíró szekvencia diagram
 A fejlesztés során a Catch2 framework (CAFF parser) segítségével készülnek a unit tesztek.<br>
 [https://github.com/catchorg/Catch2](https://github.com/catchorg/Catch2)
 
-FLASK teszteléshez pytest<br>
+FLASK teszteléshez pytest.<br>
 [https://pytest.org](https://pytest.org)
 
 ## Funkcionális tesztelés
@@ -161,12 +161,12 @@ Selenium tesztek.
 
 |Biztonsági tesztelési pontok                    |Választott megoldás                          |
 |------------------------------------------------|---------------------------------------------|
-|Coding standard                                 | [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards)                |
+|Coding standard (C) | [SEI CERT Coding standards](https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards)                |
 |Coding standard betartásához statikus elemző    | [SonarLint](https://www.sonarlint.org/)     |
 |Natív CAFF parser dinamikus tesztelése          | [AFL](https://github.com/google/AFL)<br>[valgrind](https://www.valgrind.org/) |
 
 ### SonarLint
-A SonarLint könnyen integrálható a legtöbb fejlesztő környezethez, aminek segítségével fejlesztés közben figyelmeztet a különböző biztonsági hibákra.
+A SonarLint könnyen integrálható a legtöbb fejlesztő környezethez, ami ennek segítségével fejlesztés közben figyelmeztet a különböző biztonsági hibákra.
 
 ### AFL
 Az american fuzzy lop (AFL) egy brute-force fuzzer, amelynek segítségével különböző bemeneteket állíthatunk elő a program száma. A fuzzer feljegyzi, hogy mely bemenetekre omlott össze a program, így később ez alapján javíthatunk a program működésén.
