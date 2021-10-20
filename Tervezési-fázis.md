@@ -148,7 +148,7 @@ Selenium tesztek.
 A SonarLint könnyen integrálható a legtöbb fejlesztő környezethez, aminek segítségével fejlesztés közben figyelmeztet a különböző biztonsági hibákra.
 
 ### AFL
-Az american fuzzy lop (AFL) egy brute-foce fuzzer, amelynek segítségével különböző bemeneteket állíthatunk elő a program száma. A fuzzer feljegyzi, hogy mely bemenetekre omlott össze a program, így később ez alapján javíthatunk a program működésén.
+Az american fuzzy lop (AFL) egy brute-force fuzzer, amelynek segítségével különböző bemeneteket állíthatunk elő a program száma. A fuzzer feljegyzi, hogy mely bemenetekre omlott össze a program, így később ez alapján javíthatunk a program működésén.
 
 ### valgrind
 A valgrind tool segítségével automatikusan detektálni tudjuk a memória szivárgásokat.
