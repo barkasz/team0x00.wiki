@@ -29,19 +29,20 @@ Az alábbi fejezet ismerteti a szoftverrel kapcsolatos követelményeket, mind f
 ## Use-case-ek
 ![Use-case diagram](https://github.com/barkasz/team0x00/blob/main/docs/images/abrak-UseCaseDiagram.png)
 
-## Biztonsági követelmények és célok
+## Biztonsági követelmények
 * Bizalmasság (confidentiality)
-	* A feltöltött fájlokat csak a regisztrált, bejelentkezett felhasználók és adminisztrátorok érik el
+	* A feltöltött fájlokat csak a regisztrált, bejelentkezett felhasználók és adminisztrátorok érik el.
 * Integritás (integrity)
-	* Csak adminisztrátor módosíthat vagy törölhet adatot
+	* Csak adminisztrátor módosíthat vagy törölhet adatot.
 * Elérhetőség (availability)
+	* A rendszer funkciói mindig elérhetőek a felhasználók számára.
 * Autentikáció (authentication)
-	* A felhasználói fiókok regisztráció során jönnek létre
-	* A rendszer csak bejelentkezés után használható
+	* A felhasználói fiókok regisztráció során jönnek létre.
+	* A rendszer csak bejelentkezés után használható.
 * Autorizáció (authorization)
-	* Az adatok módosításának, törlésének joga az adminisztrátori szerepkörhöz kötött
+	* Az adatok módosításának, törlésének joga az adminisztrátori szerepkörhöz kötött.
 * Auditálás (auditing)
-	* Minden felhasználó és adminisztrátor tevékenységét naplózni kell
+	* Minden felhasználó és adminisztrátor tevékenységét naplózni kell.
 
 # Threat assessment
 ## Assetek megállapítása
