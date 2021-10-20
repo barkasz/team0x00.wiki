@@ -78,7 +78,7 @@ A threatek meghatározására a STRIDE-ot használtuk.
 * Nem bejelentkezett látogató megpróbál hozzáférni a feltöltött képekhez, vagy adatokat módosítani.
 * A felhasználó megpróbál hozzáférni más felhasználókról tárolt adatokhoz.
 * A támadó megpróbálja törölni az adatbázisok tartalmát.
-* A támadó speciálisan formázott szöveget ír egy beviteli mezőbe.
+* A támadó kártékony kódot ír egy beviteli mezőbe.
 
 ## Biztonsági mechanizmusok
 
