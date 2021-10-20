@@ -24,7 +24,7 @@ Az alábbi fejezet ismerteti a szoftverrel kapcsolatos követelményeket, mind f
 * A backend többi részét Python nyelven implementáljuk.
 
 ## Kliens oldali követelmények
-* webes implementáció
+* A webes klienst React-ben készítjük.
 
 ## Use-case-ek
 ![Use-case diagram](https://github.com/barkasz/team0x00/blob/main/docs/images/abrak-UseCaseDiagram.png)
