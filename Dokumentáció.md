@@ -1,0 +1,1 @@
+Itt található az elkészült alkalmazás dokumentációja.
