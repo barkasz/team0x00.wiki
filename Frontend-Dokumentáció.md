@@ -50,8 +50,6 @@ Kisebb komponensek:
 - Comment
 - Popup
 
----
-
 ### Szolgáltatások
 
 Az *src/services* mappába emeltük ki a több komponens által használt, logikát tartalmazó kódrészleteket. Ezek közül a legfontosabb az *api-service.js*, mely a backend API-val való kommunikáció függvényeit tartalmazza.
@@ -68,7 +66,7 @@ Fontos észrevétel, hogy mindegyik fetch url-ben hiányzik a host name és a po
 
 Ez a service csupán esztétikai célokat szolgál, a *picsum* nevű oldalról ad vissza egy url-t egy véletlenszerűen kiválasztott képhez. Ezt használjuk az alkalmazásban a profilképek előállítására, megjelenítésére. Ha a *picsum* nem elérhető, mindenhol beállítottunk egy default fallback képet, melyet az *assets/default-user.png* címen találunk.
 
----
+
 
 ### Hook-ok
 
@@ -78,13 +76,11 @@ Bejelentkezéskor a backend-től visszakapjuk a bejelentkezett felhasználó ada
 
 Ezt a célt szolgálja a *hooks/useToken* cutom hook, mely segítségével beállítható, és kiolvasható ez a token.
 
----
 
 ### Assetek
 
 Az alkalmazásban használt képeket, ikonokat mind az *src/assets* mappába helyeztük. Innen importálják be az egyes komponensek a nekik szükséges statikus asseteket.
 
----
 
 ### Stílusok
 
@@ -93,7 +89,6 @@ A stílusok megvalósítására a hagyományos, .*css* stíluslapokat választot
 Az általános, globális stílusokat az  *src/styles* mappában levő *stylesheet.css* fájl tartalmazza. Kommentekkel igyekeztük ezt is megfelelően strukturálni, hogy ne legyen túl nehezen áttekinthető.
 
 Az alkalmazás elsődleges betűtípusa a *Poppins* font család, melyet az *src/fonts* mappából lokálisan hostolunk, és innen importáljuk be a stíluslapokba is.
-
 
 
 ## Authorizáció megvalósítása
@@ -112,7 +107,6 @@ A session storage-be elmentett token tartalmazza a felhasználó nevét és jogo
   - viszont számára nem fognak megjelenni a felhasználók, hiszen a backend nem ad vissza semmit olyan kérésre, mely nem adminisztrátor jogú felhasználótól érkezik
 - A posztokon megjelenik egy törlés gomb
   - az adminok ennek segítségével törölhetik a posztokat
-
 
 
 Kijelentkezéskor tölörjük a session storage-ben lévő tokent, így a felhasználó ismét csak a login oldalt lesz képes meglátogatni.
