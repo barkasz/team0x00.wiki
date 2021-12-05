@@ -6,17 +6,18 @@ Lefordítottuk a forráskódot a “afl-clang++” program és a  “-lm -std=�
 “afl-clang++ -lm -std=c++11 src/main.cpp src/ciff/ciff.cpp src/ciff/ciff.hpp src/cpplog.hpp src/caff/caff_parser.cpp src/caff/caff.hpp src/cpplog.hpp src/caff/date_validator.hpp src/gif_converter.cpp src/gif_converter.h src/gif-h/gif.h”
 
 **Fordítás:**
-![Afl forditas](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-forditas-tesztelese.png)
+![Afl forditas](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-forditas.png)
 
 A fordítást követően teszteltük, hogy a clang fordítóval fordított program a követelményeknek megfelelően működik-e. A futtatás után a program ugyanazt a kimenetet adta mint a g++ fordítóval fordított program. Alább a program kimenete látható.
+![Afl forditas tesztelese](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-forditas-tesztelese.png)
 
 Ezt követően 18 óráig futattuk az afl programot. Az alábbi paranccsal indítottuk el az afl programot:
-
+![Afl fuzzolas parancs](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-fuzzolas-parancs.png)
 
 Alább látható az afl futás közben
+![Afl fuzzolas futas kozben](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-fuzzolas-futas-kozben.png)
 
 Az ábrán látszik, hogy egyszer sem történ összeomlás lefagyás pedig csak egyszer történt.
-
 
 ## Valgrind
 A Valgrind használatához is újrafordított a program a “g++” fordítóval és a “-Wall -lm -g -std=c++11” paramáterekkel.
