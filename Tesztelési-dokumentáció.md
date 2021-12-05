@@ -6,6 +6,7 @@ Lefordítottuk a forráskódot a “afl-clang++” program és a  “-lm -std=�
 “afl-clang++ -lm -std=c++11 src/main.cpp src/ciff/ciff.cpp src/ciff/ciff.hpp src/cpplog.hpp src/caff/caff_parser.cpp src/caff/caff.hpp src/cpplog.hpp src/caff/date_validator.hpp src/gif_converter.cpp src/gif_converter.h src/gif-h/gif.h”
 
 **Fordítás:**
+![Afl forditas](https://github.com/barkasz/team0x00/blob/main/docs/images/afl-forditas-tesztelese.png)
 
 A fordítást követően teszteltük, hogy a clang fordítóval fordított program a követelményeknek megfelelően működik-e. A futtatás után a program ugyanazt a kimenetet adta mint a g++ fordítóval fordított program. Alább a program kimenete látható.
 
