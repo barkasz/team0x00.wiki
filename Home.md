@@ -6,6 +6,7 @@ Az alkalmazásunk három nagy komponensből épül fel. A caff fájlokat beolvas
 
 **Dokumentáció**
 - [Frontend Dokumentáció](https://github.com/barkasz/team0x00/wiki/Frontend-Dokumentáció)
+- [Frontend Dokumentáció](https://github.com/barkasz/team0x00/wiki/Backend-dokument%C3%A1ci%C3%B3)
 - [Nativ Parser](https://github.com/barkasz/team0x00/wiki/Nat%C3%ADv-parser)
 
 **Tesztelés**
