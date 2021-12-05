@@ -4,7 +4,7 @@ A webalkalmazásunk két fő részre osztható, backendre és frontendre. A back
 
 Annak érdekében, hogy a backend szolgáltatások könnyedén indíthatók legyenek az image-eket docker-compose segítségével szerveztük egységbe. Ennek segítségével nem csak az alkalmazás indítása és leállítása vált egyszerűen kezelhetővé, de szolgáltatás kapunk az alkalmazás automatikus menedzselésére ís. 
 
-A dockerizált környezet nagy mértékben segítette a front fejlesztési folyamatokat is.
+A dockerizált környezet nagy mértékben segítette a frontend fejlesztési folyamatokat is.
 
 Backend szolgáltatások elindítása:
 
