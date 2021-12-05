@@ -42,5 +42,5 @@ A tesztkörnyezet a következő lépések segítségével üzemelhető be:
 chrome://extensions/ -> Selenium IDE: Details menüpont -> Allow access to file URLs engedélyezése (a fájlfeltöltés miatt van rá szükség)
 ![chrome-extensions](https://github.com/barkasz/team0x00/blob/main/docs/images/chrome-extensions.png)
 ![selenium allow access](https://github.com/barkasz/team0x00/blob/main/docs/images/selenium-allow-access.png)
-* A selenium teszt gyűjtemények a selenium/team0x00-caffgram.side fájl tartalmazza, amely gyűjtemény a Selenium IDE-be importálható és futtatható.
+* A selenium teszt gyűjteményeket a selenium/team0x00-caffgram.side fájl tartalmazza, amely gyűjtemény a Selenium IDE-be importálható és futtatható.
 ![selenium tesztek](https://github.com/barkasz/team0x00/blob/main/docs/images/selenium-tests.png)
